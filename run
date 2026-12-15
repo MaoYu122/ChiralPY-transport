@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+env_dir=${VIRTUAL_ENV:-${CONDA_PREFIX:-$HOME/anaconda3}}
+if [[ -x "$env_dir/bin/python3" ]]; then
+    PATH="$env_dir/bin:$PATH"
+fi
+exec python3 -B -u ChiralPY/code/ChiralPY.py

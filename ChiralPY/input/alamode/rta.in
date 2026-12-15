@@ -1,0 +1,37 @@
+&general
+    borninfo = BORNINFO
+    delta_e = 0.895674266666264
+    dt = 1.0
+    emax = 256.488539999994
+    emin = -12.2137399998848
+    fcsxml = FC3_lasso.xml
+    kd = Zn Se
+    mode = rta
+    nkd = 2
+    nonanalytic = 2
+    prefix = mp-380-2
+    tmax = 50.0
+    tmin = 1.0
+    tolerance = 1.8897259886e-05
+/
+&scph
+/
+&qha
+/
+&relax
+/
+&cell
+    1.000000000000000
+    7.525462347016076 0.000000000000000 0.000000000000000
+    -3.762731173508038 6.517241567739186 0.000000000000000
+    0.000000000000000 0.000000000000000 12.362833617237929
+/
+&kpoint
+    2
+    18 18 11
+/
+&analysis
+    isotope = 2
+    kappa_coherent = 1
+    kappa_spec = 1
+/

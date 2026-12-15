@@ -1,0 +1,229 @@
+{
+    "$\\kappa$": [
+        "$\\kappa_{xx}$",
+        "$\\kappa_{yy}$",
+        "$\\kappa_{zz}$"
+    ],
+    "$\\alpha$": [
+        "$\\alpha_{xy}$",
+        "$\\alpha_{yx}$"
+    ],
+    "$\\chi$": [
+        "$\\chi_{xy}$",
+        "$\\chi_{yx}$"
+    ],
+    "_component_relations": {
+        "schema_version": 1,
+        "basis": "native Cartesian coordinates of the archived transport run for each tensor and size",
+        "status_note": "Relations are constraints on the symmetry-ideal tensor, not equalities enforced by rewriting the saved numeric data.",
+        "data_component_order": [
+            "xx",
+            "xy",
+            "xz",
+            "yx",
+            "yy",
+            "yz",
+            "zx",
+            "zy",
+            "zz"
+        ],
+        "comparison_relative_threshold": 0.0001,
+        "tensors": {
+            "$\\kappa$": {
+                "basis_evidence": "archived tensor frame",
+                "data_available": true,
+                "constraints": {
+                    "common": {
+                        "space_group": 186,
+                        "point_group": "6mm",
+                        "native_operation_point_group": "6mm",
+                        "full_group_independently_confirmed": true,
+                        "independent_components": [
+                            "xx",
+                            "zz"
+                        ],
+                        "symmetry_forbidden_components": [
+                            "xy",
+                            "xz",
+                            "yx",
+                            "yz",
+                            "zx",
+                            "zy"
+                        ],
+                        "relations": [
+                            {
+                                "lhs": "yy",
+                                "rhs": {
+                                    "xx": 1
+                                },
+                                "latex": "$\\kappa_{yy} = \\kappa_{xx}$"
+                            }
+                        ]
+                    }
+                },
+                "comparison_by_size": {
+                    "bulk": {
+                        "max_abs_relation_residual": 0.014852003499981947,
+                        "relative_to_block_max": 9.25320787357925e-06,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1mm": {
+                        "max_abs_relation_residual": 0.014848509500012597,
+                        "relative_to_block_max": 2.1933475270697223e-05,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "10um": {
+                        "max_abs_relation_residual": 0.01464914559998931,
+                        "relative_to_block_max": 0.00010010337780539659,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1um": {
+                        "max_abs_relation_residual": 0.01352714723000048,
+                        "relative_to_block_max": 0.0002760184981933025,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "100nm": {
+                        "max_abs_relation_residual": 0.008316142680000027,
+                        "relative_to_block_max": 0.0006182030683425778,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    }
+                }
+            },
+            "$\\alpha$": {
+                "basis_evidence": "archived tensor frame",
+                "data_available": true,
+                "constraints": {
+                    "common": {
+                        "space_group": 186,
+                        "point_group": "6mm",
+                        "native_operation_point_group": "6mm",
+                        "full_group_independently_confirmed": true,
+                        "independent_components": [
+                            "xy"
+                        ],
+                        "symmetry_forbidden_components": [
+                            "xx",
+                            "xz",
+                            "yy",
+                            "yz",
+                            "zx",
+                            "zy",
+                            "zz"
+                        ],
+                        "relations": [
+                            {
+                                "lhs": "yx",
+                                "rhs": {
+                                    "xy": -1
+                                },
+                                "latex": "$\\alpha_{yx} = -\\alpha_{xy}$"
+                            }
+                        ]
+                    }
+                },
+                "comparison_by_size": {
+                    "bulk": {
+                        "max_abs_relation_residual": 1.0451405033999753e-19,
+                        "relative_to_block_max": 6.968459632923671e-06,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1mm": {
+                        "max_abs_relation_residual": 1.0450840589000122e-19,
+                        "relative_to_block_max": 1.8895029477413733e-05,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "10um": {
+                        "max_abs_relation_residual": 1.0368974760999843e-19,
+                        "relative_to_block_max": 0.0006965089947859787,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1um": {
+                        "max_abs_relation_residual": 9.564870920999803e-20,
+                        "relative_to_block_max": 0.002149677043022314,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "100nm": {
+                        "max_abs_relation_residual": 5.753471061999993e-20,
+                        "relative_to_block_max": 0.004992523630206424,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    }
+                }
+            },
+            "$\\chi$": {
+                "basis_evidence": "archived tensor frame",
+                "data_available": true,
+                "constraints": {
+                    "common": {
+                        "space_group": 186,
+                        "point_group": "6mm",
+                        "native_operation_point_group": "6mm",
+                        "full_group_independently_confirmed": true,
+                        "independent_components": [
+                            "xy"
+                        ],
+                        "symmetry_forbidden_components": [
+                            "xx",
+                            "xz",
+                            "yy",
+                            "yz",
+                            "zx",
+                            "zy",
+                            "zz"
+                        ],
+                        "relations": [
+                            {
+                                "lhs": "yx",
+                                "rhs": {
+                                    "xy": -1
+                                },
+                                "latex": "$\\chi_{yx} = -\\chi_{xy}$"
+                            }
+                        ]
+                    }
+                },
+                "comparison_by_size": {
+                    "bulk": {
+                        "max_abs_relation_residual": 6.889926865000019e-13,
+                        "relative_to_block_max": 7.963726172530999e-05,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1mm": {
+                        "max_abs_relation_residual": 6.889050747000001e-13,
+                        "relative_to_block_max": 0.0001912030498509827,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "10um": {
+                        "max_abs_relation_residual": 6.807431105999806e-13,
+                        "relative_to_block_max": 0.0022470570366883466,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "1um": {
+                        "max_abs_relation_residual": 6.17030078829994e-13,
+                        "relative_to_block_max": 0.010307598042834402,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    },
+                    "100nm": {
+                        "max_abs_relation_residual": 3.2930579868000103e-13,
+                        "relative_to_block_max": 0.01852665635264258,
+                        "zero_despite_allowed_in_native_frame": [],
+                        "nonzero_despite_forbidden_in_native_frame": []
+                    }
+                }
+            }
+        }
+    }
+}
