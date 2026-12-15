@@ -1,0 +1,11 @@
+{
+  "title": "ChiralPY-transport for phonon angular momentum and thermal transport",
+  "creators": [
+    {
+      "name": "Mao, Yu"
+    }
+  ],
+  "description": "ChiralPY-transport calculates phonon angular momentum, pseudo-angular momentum, helicity, cycloidicity and magnetic moments along high-symmetry paths. It evaluates the thermal conductivity, phonon angular momentum response and thermally induced magnetization using phonon lifetimes on a uniform wave-vector mesh. The ZnSe example (mp-380) includes inputs and results for bulk and four finite sample sizes from 1 to 50 K. This software is based on the original ChiralPY Code Ocean capsule 9518530 developed by Yue Yang, Yu Mao, Zhanghuan Li and Yuanfeng Xu.",
+  "upload_type": "software",
+  "license": "mit"
+}
