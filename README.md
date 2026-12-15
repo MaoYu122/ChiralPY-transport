@@ -15,7 +15,7 @@ You can also run `python3 ChiralPY/code/ChiralPY.py`. The calculation writes to 
 
 ## Inputs
 
-[ChiralPY/input](ChiralPY/input) contains the eight files for ZnSe (mp-380, calculation record mp-380-2). The example runs directly from these files.
+[ChiralPY/input](ChiralPY/input) contains the eight files for ZnSe (mp-380). The example runs directly from these files.
 
 | Files | Use |
 | --- | --- |
